@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------
+# OS and editor clutter
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------
+# Local preview / QA files (never part of the published site)
+# ---------------------------------------------------------------
+_check/
+_preview/
+preview-full.html
+video-preview.html
+.tools/
+
+# ---------------------------------------------------------------
+# Distribution archive and the unzipped copy of it
+# The repository root is already the site, so these are duplicates.
+# ---------------------------------------------------------------
+ZELMIE-portfolio-website.zip
+ZELMIE-portfolio-website/
+
+# ---------------------------------------------------------------
+# Original unprocessed uploads (raw phone scans, source video, Flash source)
+# The optimized, web-ready versions in assets/ are what the site uses.
+# ---------------------------------------------------------------
+/*.jpg
+/*.mp4
+/*.fla
+
+# ---------------------------------------------------------------
+# Secrets and credentials (never commit these)
+# ---------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa*
